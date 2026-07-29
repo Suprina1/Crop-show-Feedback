@@ -1,101 +1,79 @@
-body{
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
 
-margin:0;
-
-padding:0;
-
-background:#eef6ec;
-
-font-family:Arial, Helvetica, sans-serif;
-
+    /* Background */
+    background: linear-gradient(135deg, #e8f5e9 0%, #f8fcf8 50%, #dcedc8 100%);
+    min-height: 100vh;
 }
 
-.container{
+.container {
+    max-width: 850px;
+    margin: 60px auto;
+    background: rgba(255, 255, 255, 0.96);
+    padding: 55px;
+    text-align: center;
+    border-radius: 18px;
 
-max-width:850px;
+    /* Shadow */
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
 
-margin:60px auto;
-
-background:white;
-
-padding:50px;
-
-text-align:center;
-
-border-radius:15px;
-
-box-shadow:0 0 20px rgba(0,0,0,.15);
-
+    /* Subtle border */
+    border: 1px solid #d8ead5;
 }
 
-.logo{
-
-width:120px;
-
-margin-bottom:20px;
-
+.logo {
+    width: 120px;
+    margin-bottom: 20px;
 }
 
-h1{
-
-color:#1b5e20;
-
-margin-bottom:5px;
-
+h1 {
+    color: #1b5e20;
+    margin-bottom: 8px;
+    font-size: 38px;
 }
 
-h2{
-
-color:#2e7d32;
-
-margin-top:0;
-
+h2 {
+    color: #2e7d32;
+    margin-top: 0;
+    font-size: 28px;
 }
 
-h3{
-
-color:#4caf50;
-
-font-weight:normal;
-
-margin-bottom:30px;
-
+h3 {
+    color: #4caf50;
+    font-weight: normal;
+    margin-bottom: 30px;
+    font-size: 22px;
 }
 
-p{
-
-font-size:18px;
-
-line-height:1.8;
-
-color:#555;
-
+p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
 }
 
-.button{
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 18px 40px;
 
-display:inline-block;
+    background: linear-gradient(135deg, #43a047, #2e7d32);
 
-margin-top:30px;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
 
-padding:18px 40px;
+    border-radius: 12px;
 
-background:#2e7d32;
+    transition: all 0.3s ease;
 
-color:white;
-
-text-decoration:none;
-
-font-size:22px;
-
-border-radius:10px;
-
-transition:.3s;
-
+    box-shadow: 0 8px 18px rgba(46, 125, 50, 0.3);
 }
 
-.button:hover{
-
-background:#1b5e20;
-
+.button:hover {
+    background: linear-gradient(135deg, #2e7d32, #1b5e20);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 22px rgba(27, 94, 32, 0.4);
 }
